@@ -1,0 +1,72 @@
+.container {
+    display: grid;
+    grid-template-columns: 290px 610px 290px;
+    gap: 20px;
+    padding: 70px 50px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .imageBox {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .left,
+  .right {
+    width: 290px;
+    height: 414.28px;
+  }
+  
+  .center {
+    width: 610px;
+    height: 420px;
+  }
+  
+  .image {
+    object-fit: cover;
+  }
+  
+  .overlayContent {
+    position: absolute;
+    text-align: center;
+    color: black;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.6);
+  }
+  
+  .overlayContent h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  
+  .shopButton {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: black;
+    border: 2px solid black;
+    background-color: white;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  .shopButton:hover {
+    background-color: black;
+    color: white;
+  }
+  
+  .imageBox:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease-in-out;
+  }

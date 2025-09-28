@@ -1,0 +1,195 @@
+.dashboardContainer {
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f4f5f7;
+  }
+
+  .sidebar {
+    width: 250px;
+    background-color: #1e293b;
+    color: #e2e8f0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #facc15;
+  }
+
+  .menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .menuItem {
+    padding: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  .menuItem:hover {
+    background-color: #334155;
+    color: #facc15;
+  }
+
+  .active {
+    background-color: #0ea5e9;
+    color: #fff;
+    border-radius: 6px;
+  }
+
+  .mainContent {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+    background-color: #f9fafb;
+  }
+
+  .tabContent {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+  }
+
+  .tabContent h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #1e293b;
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .input,
+  .textarea {
+    padding: 12px;
+    font-size: 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    width: 100%;
+    background-color: #f8fafc;
+    color: #334155;
+  }
+
+  .input:focus,
+  .textarea:focus {
+    border-color: #0ea5e9;
+    outline: none;
+    box-shadow: 0 0 4px rgba(14, 165, 233, 0.4);
+  }
+
+  .textarea {
+    resize: none;
+    height: 100px;
+  }
+
+  .submitButton {
+    padding: 12px;
+    background-color: #0ea5e9;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .submitButton:hover {
+    background-color: #0284c7;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+  }
+
+  .table th,
+  .table td {
+    text-align: left;
+    padding: 12px;
+    font-size: 14px;
+    color: #334155;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .table th {
+    background-color: #f1f5f9;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  .table tr:hover {
+    background-color: #f9fafb;
+  }
+
+  .table td:last-child {
+    text-align: center;
+  }
+
+  .tableImage {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  .deleteButton,
+  .editButton {
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .deleteButton {
+    background-color: #ef4444;
+  }
+
+  .deleteButton:hover {
+    background-color: #dc2626;
+  }
+
+  .editButton {
+    background-color: #10b981;
+    margin-right: 8px;
+  }
+
+  .editButton:hover {
+    background-color: #059669;
+  }
+
+  .tabContent .table {
+    border-radius: 6px;
+    overflow-x: auto;
+  }
+
+  .table thead {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
